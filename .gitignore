@@ -1,0 +1,5 @@
+.streamlit/secrets.toml
+.vscode/
+.venv/
+__pycache__/
+*.json

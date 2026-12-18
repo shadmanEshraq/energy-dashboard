@@ -1,0 +1,12 @@
+streamlit
+gspread
+google-auth
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+scipy
+matplotlib
+seaborn
+shap
