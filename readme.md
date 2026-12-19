@@ -1,3 +1,4 @@
+![Home Energy Meter Dashboard](cover_image.png)
 # Home Energy Meter Dashboard
 
 A Streamlit app which turns irregular manual electricity meter readings into a daily consumption history and a 60-day forecast with a 90% prediction interval (using a XGBoost model with SHAP-based interpretation). Readings are taken from a Google Sheet, weather data comes from Open-Meteo.
