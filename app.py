@@ -571,6 +571,7 @@ with st.sidebar:
     st.header("Controls")
     st.caption(
         f"Latest reading: **{raw_df['Date'].max().strftime('%d/%m/%Y')}** ({len(raw_df)} entries)"
+        f"{raw_df['Reading'].max():.2f} kWh"
     )
     if st.button("Refresh Sheet Data & Retrain"):
         st.cache_data.clear()
