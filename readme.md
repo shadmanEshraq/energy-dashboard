@@ -1,17 +1,19 @@
 # Home Energy Meter Dashboard
 
-A Streamlit app that turns irregular manual electricity meter readings into a daily consumption history and a 60-day forecast with a 90% prediction interval. Readings live in a Google Sheet, weather comes from Open-Meteo, and the forecast uses XGBoost with SHAP-based interpretation.
+A Streamlit app which turns irregular manual electricity meter readings into a daily consumption history and a 60-day forecast with a 90% prediction interval (using a XGBoost model with SHAP-based interpretation). Readings are taken from a Google Sheet, weather data comes from Open-Meteo.
 
-## What it does
+## The Layout
+
+The webapp has two tabs.
 
 | Tab | Purpose |
 | --- | --- |
-| **Data Exploration** | Daily consumption (linearly interpolated), monthly totals, last 6 months, and a year-over-year comparison once at least 13 months of readings exist |
-| **Forecast & ML Model Interpretation** | Forecast through the end of next month (max 60 days), test-set metrics, permutation importance, SHAP beeswarm, and a per-day waterfall and force plot |
+| **Data Exploration** | Daily consumption (linearly interpolated), monthly totals, last 6 months, and a year-over-year comparison once at least 13 months of readings exist. |
+| **Forecast & ML Model Interpretation** | Forecast through the end of next month (max 60 days), test-set metrics, permutation importance, SHAP beeswarm, and a per-day waterfall and force plot. |
 
-The sidebar shows the latest reading date, a **Refresh Sheet Data & Retrain** button, and up to five **planned away periods**. Away periods set the `is_away_period` flag for future dates, so the forecast lowers baseline consumption for planned trips.
+The sidebar shows the latest reading on the meter and reading date, a **Refresh & Retrain** button, and up to five **planned away periods**. Away periods set the `is_away_period` flag for future dates, so the forecast lowers baseline consumption for the time users would be away.
 
-## Architecture
+## Workflow Diagrams
 
 ```mermaid
 flowchart LR

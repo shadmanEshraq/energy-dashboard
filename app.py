@@ -574,7 +574,7 @@ with st.sidebar:
         f" **{raw_df['Reading'].max():.0f} kWh**"
         f" on {raw_df['Date'].max().strftime('%d/%m/%Y')}  \n (total {len(raw_df)} entries)"
     )
-    if st.button("Refresh Sheet Data & Retrain"):
+    if st.button("Refresh & Retrain"):
         st.cache_data.clear()
         st.rerun()
 
