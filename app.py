@@ -570,7 +570,7 @@ except Exception as e:
 with st.sidebar:
     st.header("Controls")
     st.caption(
-        f"Latest reading :\n"
+        f"Latest Reading :\n"
         f" **{raw_df['Reading'].max():.0f} kWh**"
         f" on {raw_df['Date'].max().strftime('%d/%m/%Y')}  \n (total {len(raw_df)} entries)"
     )
